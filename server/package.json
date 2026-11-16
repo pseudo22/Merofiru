@@ -32,6 +32,9 @@
     "ws": "^5.2.5"
   },
   "overrides": {
+    "express": {
+      "path-to-regexp": "^0.1.13"
+    },
     "ip-address": "^10.3.1",
     "js-yaml": "^4.3.1",
     "jws": "^3.2.3",
